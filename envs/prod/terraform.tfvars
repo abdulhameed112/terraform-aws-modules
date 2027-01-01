@@ -1,1 +1,1 @@
-name="demo-prod"
+name = "demo-prod"
